@@ -1,0 +1,29 @@
+name: Build QazMarkets IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for iPhone
+        run: |
+          set -euo pipefail
+          xcodebuild -project QazMarkets.xcodeproj -scheme QazMarkets -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/qaz-build" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          mkdir -p dist/Payload
+          ditto "$RUNNER_TEMP/qaz-build/Build/Products/Release-iphoneos/QazMarkets.app" dist/Payload/QazMarkets.app
+          cd dist
+          /usr/bin/zip -qry QazMarkets.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: QazMarkets-IPA
+          path: dist/QazMarkets.ipa
+          if-no-files-found: error

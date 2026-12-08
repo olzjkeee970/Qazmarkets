@@ -1,0 +1,32 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000001 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QazMarketsApp.swift; sourceTree = "<group>"; };
+		00000000000000000000000B = { isa = PBXBuildFile; fileRef = 000000000000000000000001; };
+		000000000000000000000002 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		00000000000000000000000C = { isa = PBXBuildFile; fileRef = 000000000000000000000002; };
+		000000000000000000000003 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketAPI.swift; sourceTree = "<group>"; };
+		00000000000000000000000D = { isa = PBXBuildFile; fileRef = 000000000000000000000003; };
+		000000000000000000000004 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuoteView.swift; sourceTree = "<group>"; };
+		00000000000000000000000E = { isa = PBXBuildFile; fileRef = 000000000000000000000004; };
+		000000000000000000000019 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QazMarkets.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000016 = { isa = PBXGroup; children = (000000000000000000000017, 000000000000000000000018,); sourceTree = "<group>"; };
+		000000000000000000000017 = { isa = PBXGroup; children = (000000000000000000000001, 000000000000000000000002, 000000000000000000000003, 000000000000000000000004,); path = QazMarkets; sourceTree = "<group>"; };
+		000000000000000000000018 = { isa = PBXGroup; children = (000000000000000000000019,); name = Products; sourceTree = "<group>"; };
+		00000000000000000000001A = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000B, 00000000000000000000000C, 00000000000000000000000D, 00000000000000000000000E,); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000001B = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000001C = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		000000000000000000000015 = { isa = PBXNativeTarget; buildConfigurationList = 00000000000000000000001E; buildPhases = (00000000000000000000001A, 00000000000000000000001B, 00000000000000000000001C,); buildRules = (); dependencies = (); name = QazMarkets; productName = QazMarkets; productReference = 000000000000000000000019; productType = "com.apple.product-type.application"; };
+		000000000000000000000014 = { isa = PBXProject; attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; }; buildConfigurationList = 00000000000000000000001D; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 000000000000000000000016; productRefGroup = 000000000000000000000018; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000015,); };
+		00000000000000000000001D = { isa = XCConfigurationList; buildConfigurations = (00000000000000000000001F, 000000000000000000000020,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		00000000000000000000001E = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000021, 000000000000000000000022,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		00000000000000000000001F = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		000000000000000000000020 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		000000000000000000000021 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = QazMarkets; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; PRODUCT_BUNDLE_IDENTIFIER = kz.qazmarkets.personal; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTS_MACCATALYST = NO; }; name = Debug; };
+		000000000000000000000022 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = QazMarkets; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; PRODUCT_BUNDLE_IDENTIFIER = kz.qazmarkets.personal; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SUPPORTS_MACCATALYST = NO; }; name = Release; };
+	};
+	rootObject = 000000000000000000000014;
+}
